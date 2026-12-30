@@ -78,8 +78,6 @@ ai-mood-tracker/
 
 ## À propos du projet
 
-- **Période :** février 2025 – octobre 2025
-- **Rôle principal :** Macyl MOUMOU
 - **Technologies :** Python, OpenCV, DeepFace, Streamlit, pandas, matplotlib
 - **Objectif pédagogique :** première expérience complète en IA, de la capture en temps réel à la visualisation d'un tableau de bord.
 
